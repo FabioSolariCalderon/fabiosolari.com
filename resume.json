@@ -1,0 +1,224 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Fabio Solari",
+    "label": "Finance Operations Specialist — Procure-to-Pay, SAP FICO & Process Automation",
+    "email": "fabiosolaricalderon@outlook.com",
+    "phone": "+39 351 421 1200",
+    "url": "https://fabiosolari.com/",
+    "summary": "Finance operations professional specialising in Procure-to-Pay, SAP FICO and process automation. Owns the P2P cycle for EssilorLuxottica's Iberian subsidiaries within GBS EMEA, building Python and SAP automations that shorten month-end close and remove manual work from finance teams.",
+    "location": {
+      "city": "Agordo",
+      "region": "Veneto",
+      "countryCode": "IT"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "fabiosolari",
+        "url": "https://www.linkedin.com/in/fabiosolari/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "EssilorLuxottica",
+      "location": "Agordo, Italy",
+      "position": "GBS EMEA AP Subsidiaries Specialist",
+      "url": "https://www.essilorluxottica.com/",
+      "startDate": "2025",
+      "summary": "End-to-end Procure-to-Pay for the Iberian subsidiaries within Global Business Services EMEA.",
+      "highlights": [
+        "Run the end-to-end P2P cycle for the Iberian subsidiaries within GBS EMEA, ensuring financial compliance and control across corporate finance workflows.",
+        "Automated General Ledger and cost-centre assignment for 30% of invoice volume in SAP FICO, improving accuracy and throughput.",
+        "Reduced DUA customs registration time by 90% by designing and deploying Python automation on top of SAP FICO.",
+        "Built algorithmic matching and clearing tools for AP transactions, materially accelerating month-end close.",
+        "Deliver financial reporting and integration insight for the Group's latest acquisitions in Spain and Portugal.",
+        "Manage key vendor and logistics relationships to improve supply-chain workflows and working-capital efficiency."
+      ]
+    },
+    {
+      "name": "Falabella",
+      "location": "Santiago, Chile",
+      "position": "International Marketplace Analyst",
+      "startDate": "2023",
+      "endDate": "2024",
+      "highlights": [
+        "Built and maintained seller KPI and revenue dashboards for South America's leading retail and e-commerce group.",
+        "Automated third-party seller onboarding and lifecycle workflows, cutting manual processing time.",
+        "Produced quantitative demand forecasts to drive inventory planning and seller performance.",
+        "Managed US and Chinese retail partners entering the Chilean market, supporting cross-border e-commerce growth."
+      ]
+    },
+    {
+      "name": "LOTUS Producciones (Lollapalooza Chile)",
+      "location": "Chile",
+      "position": "Database Analyst (Internship)",
+      "startDate": "2022",
+      "endDate": "2022",
+      "highlights": [
+        "Ran credential issuance and database integrity for 40,000+ accredited staff at Lollapalooza Chile 2022, and coordinated access logistics for 20+ international agents.",
+        "Integrated external suppliers into the Puntoticket ticketing platform and managed role-based access permissions across site operations."
+      ]
+    },
+    {
+      "name": "Neo Bags Design",
+      "location": "Chile",
+      "position": "R&D Product Manager",
+      "startDate": "2020",
+      "endDate": "2021",
+      "highlights": [
+        "Led a sustainable-product R&D project from concept through MVP and validation, co-funded by CORFO and Teck, applying circular-economy principles across the supply chain."
+      ]
+    },
+    {
+      "name": "Iquique Port Company",
+      "location": "Iquique, Chile",
+      "position": "English–Spanish Business Interpreter",
+      "startDate": "2018",
+      "endDate": "2018",
+      "highlights": [
+        "Provided consecutive interpretation for international trade and mining delegations at the Port of Iquique, working with technical and commercial terminology."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Bologna",
+      "area": "Business Management — Global & Emerging Markets",
+      "studyType": "MSc",
+      "startDate": "2024",
+      "endDate": "2026"
+    },
+    {
+      "institution": "University of Chile",
+      "area": "Business Engineering (Ingeniería Comercial) — Business Administration",
+      "studyType": "BSc",
+      "startDate": "2017",
+      "endDate": "2023"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Visión Global Scholarship",
+      "date": "2023",
+      "summary": "International exchange at the University of Warwick, Coventry, United Kingdom."
+    }
+  ],
+  "certificates": [
+    {
+      "name": "International Production Capacity & Equipment Manufacturing Cooperation Programme",
+      "date": "2024",
+      "issuer": "Academy of International Business Officials, Ministry of Commerce of China"
+    },
+    {
+      "name": "SQL for Data Science",
+      "date": "2023",
+      "issuer": "University of California, Davis (Coursera)"
+    },
+    {
+      "name": "Doing Business in China",
+      "date": "2021",
+      "issuer": "Fudan University"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Finance & ERP",
+      "keywords": [
+        "SAP FICO",
+        "SAP MM",
+        "Procure-to-Pay (P2P)",
+        "Accounts Payable",
+        "Month-end close & reconciliation",
+        "Vendor management"
+      ]
+    },
+    {
+      "name": "Automation & data",
+      "keywords": [
+        "Python",
+        "SQL",
+        "R",
+        "Excel (advanced)",
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "Analytics & BI",
+      "keywords": [
+        "Power BI",
+        "Tableau",
+        "Stata",
+        "SPSS",
+        "RapidMiner",
+        "Demand forecasting"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Native (C2)"
+    },
+    {
+      "language": "Italian",
+      "fluency": "Professional (C1)"
+    },
+    {
+      "language": "Mandarin",
+      "fluency": "Basic"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Giovanni Rana — Brazil market entry",
+      "description": "Brazil market-entry and brand strategy for an FMCG product line. Client engagement, University of Bologna MSc.",
+      "startDate": "2024",
+      "endDate": "2025",
+      "entity": "University of Bologna",
+      "type": "academic client engagement"
+    },
+    {
+      "name": "Coccinelle — Saudi Arabia brand positioning",
+      "description": "Brand-positioning strategy for the Saudi Arabian luxury market. Client engagement, University of Bologna MSc.",
+      "startDate": "2024",
+      "endDate": "2025",
+      "entity": "University of Bologna",
+      "type": "academic client engagement"
+    },
+    {
+      "name": "Comfort Zone — Mainland China channel & portfolio strategy",
+      "description": "Channel strategy and product-portfolio optimisation for Mainland China. Client engagement, University of Bologna MSc.",
+      "startDate": "2024",
+      "endDate": "2025",
+      "entity": "University of Bologna",
+      "type": "academic client engagement"
+    },
+    {
+      "name": "Chilean Olympic Committee — compensation design",
+      "description": "Design of the employee compensation and benefits package. Client engagement, University of Chile.",
+      "startDate": "2019",
+      "endDate": "2023",
+      "entity": "University of Chile",
+      "type": "academic client engagement"
+    },
+    {
+      "name": "Enjoy Chile — SEO & SEM strategy",
+      "description": "SEO and SEM strategy for a leisure and entertainment group. Client engagement, University of Chile.",
+      "startDate": "2019",
+      "endDate": "2023",
+      "entity": "University of Chile",
+      "type": "academic client engagement"
+    }
+  ],
+  "meta": {
+    "canonical": "https://fabiosolari.com/resume.json",
+    "version": "v1.0.0",
+    "lastModified": "2026-12-06T00:00:00Z"
+  }
+}
