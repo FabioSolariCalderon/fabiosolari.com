@@ -6,7 +6,7 @@
     "email": "fabiosolaricalderon@outlook.com",
     "phone": "+39 351 421 1200",
     "url": "https://fabiosolari.com/",
-    "summary": "Finance operations professional specialising in Procure-to-Pay, SAP FICO and process automation. Owns the P2P cycle for EssilorLuxottica's Iberian subsidiaries within GBS EMEA, building Python and SAP automations that shorten month-end close and remove manual work from finance teams.",
+    "summary": "Finance operations professional specialising in Procure-to-Pay, SAP FICO and process automation. Owns the P2P cycle for EssilorLuxottica's Italian operations within GBS EMEA, building Python and SAP automations that shorten month-end close and remove manual work from finance teams.",
     "location": {
       "city": "Agordo",
       "region": "Veneto",
@@ -27,9 +27,9 @@
       "position": "GBS EMEA AP Subsidiaries Specialist",
       "url": "https://www.essilorluxottica.com/",
       "startDate": "2025",
-      "summary": "End-to-end Procure-to-Pay for the Iberian subsidiaries within Global Business Services EMEA.",
+      "summary": "End-to-end Procure-to-Pay for the Italian operations within Global Business Services EMEA.",
       "highlights": [
-        "Run the end-to-end P2P cycle for the Iberian subsidiaries within GBS EMEA, ensuring financial compliance and control across corporate finance workflows.",
+        "Run the end-to-end P2P cycle for the Italian operations within GBS EMEA, ensuring financial compliance and control across corporate finance workflows.",
         "Automated General Ledger and cost-centre assignment for 30% of invoice volume in SAP FICO, improving accuracy and throughput.",
         "Reduced DUA customs registration time by 90% by designing and deploying Python automation on top of SAP FICO.",
         "Built algorithmic matching and clearing tools for AP transactions, materially accelerating month-end close.",

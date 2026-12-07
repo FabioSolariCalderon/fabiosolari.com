@@ -1,6 +1,6 @@
 # Fabio Solari
 
-> Finance operations professional specialising in Procure-to-Pay (P2P), Accounts Payable, SAP FICO and Python process automation. GBS EMEA AP Subsidiaries Specialist at EssilorLuxottica in Agordo, Italy, owning the P2P cycle for the Group's Iberian subsidiaries. Spanish (native), English (C2), Italian (C1).
+> Finance operations professional specialising in Procure-to-Pay (P2P), Accounts Payable, SAP FICO and Python process automation. GBS EMEA AP Subsidiaries Specialist at EssilorLuxottica in Agordo, Italy, owning the P2P cycle for the Group's Italian operations. Spanish (native), English (C2), Italian (C1).
 
 This file is a factual summary of https://fabiosolari.com, kept in sync with the site. Structured data is available at https://fabiosolari.com/resume.json (JSON Resume) and in the schema.org JSON-LD embedded in the home page.
 
@@ -26,7 +26,7 @@ Last updated: 2026-12-06
 
 ## Experience
 
-- 2025 – present · GBS EMEA AP Subsidiaries Specialist · EssilorLuxottica · Agordo, Italy — end-to-end P2P for the Iberian subsidiaries; SAP FICO GL and cost-centre automation; Python customs (DUA) automation; AP reconciliation and month-end close; M&A reporting for Spain and Portugal; vendor and logistics management
+- 2025 – present · GBS EMEA AP Subsidiaries Specialist · EssilorLuxottica · Agordo, Italy — end-to-end P2P for the Italian operations; SAP FICO GL and cost-centre automation; Python customs (DUA) automation; AP reconciliation and month-end close; M&A reporting for Spain and Portugal; vendor and logistics management
 - 2023 – 2024 · International Marketplace Analyst · Falabella · Santiago, Chile — seller KPI and revenue dashboards; CRM automation of seller onboarding and lifecycle; quantitative demand forecasting; US and Chinese retail partners entering the Chilean market
 - 2022 · Database Analyst (Internship) · LOTUS Producciones (Lollapalooza Chile) · Chile — credentialing database for 40,000+ accredited staff; access logistics for 20+ international agents; supplier integration into the Puntoticket platform; role-based access permissions
 - 2020 – 2021 · R&D Product Manager · Neo Bags Design · Chile — sustainable-product R&D from concept through MVP and validation, co-funded by CORFO and Teck; circular-economy principles
