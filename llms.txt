@@ -1,32 +1,34 @@
 # Fabio Solari
 
-> Finance operations professional specialising in Procure-to-Pay (P2P), Accounts Payable, SAP FICO and Python process automation. GBS EMEA AP Subsidiaries Specialist at EssilorLuxottica in Agordo, Italy, owning the P2P cycle for the Group's Italian operations. Spanish (native), English (C2), Italian (C1).
+> Finance operations professional specialising in Procure-to-Pay (P2P), Accounts Payable, SAP FICO/MM, finance transformation and Python process automation. GBS EMEA AP Subsidiaries Specialist at EssilorLuxottica in Agordo, Italy: delivered finance transformation projects (SAP finance and procurement module transition, systems integration, workflow automation) and now owns the P2P cycle for the Group's Italian operations. Spanish (native), English (C2), Italian (C1).
 
 This file is a factual summary of https://fabiosolari.com, kept in sync with the site. Structured data is available at https://fabiosolari.com/resume.json (JSON Resume) and in the schema.org JSON-LD embedded in the home page.
 
-Last updated: 2026-12-06
+Last updated: 2026-12-08
 
 ## Summary
 
 - Current role: GBS EMEA AP Subsidiaries Specialist, EssilorLuxottica (2025 – present)
-- Domains: Procure-to-Pay, Accounts Payable, month-end close and reconciliation, financial reporting, M&A integration reporting, shared services (GBS), vendor management
+- Domains: Procure-to-Pay, finance transformation, SAP module transition, finance systems integration, Accounts Payable, month-end close and reconciliation, financial reporting, M&A integration reporting, shared services (GBS), vendor management
 - Tools: SAP FICO, SAP MM, Python, SQL, R, Excel (advanced), JavaScript, Power BI, Tableau, Stata, SPSS, RapidMiner
 - Location: Agordo (BL), Veneto, Italy. Chilean national, based in Italy.
 - Languages: Spanish (native), English (native, C2), Italian (professional, C1), Mandarin (basic)
-- Relevant role families: Accounts Payable / P2P Specialist or Lead; Finance Operations Analyst; Finance Process Automation / Transformation; SAP FICO functional roles; Shared Services / GBS finance; Financial Reporting Analyst; Business / Data Analyst in finance or e-commerce
+- Relevant role families: Accounts Payable / P2P Specialist or Lead; Finance Operations Analyst; Finance Transformation / Process Automation; SAP FICO/MM functional and transition roles; Shared Services / GBS finance; Financial Reporting Analyst; Business / Data Analyst in finance or e-commerce
 
 ## Selected results
 
+- Handled the transition of the finance (FICO) and procurement (MM) SAP modules, aligning finance and procurement workflows (EssilorLuxottica)
+- Streamlined financial workflows by connecting SAP with Python and reporting tools, reducing manual hand-offs between systems and teams (EssilorLuxottica)
 - Automated General Ledger and cost-centre assignment for 30% of invoice volume in SAP FICO (EssilorLuxottica)
-- Reduced DUA customs registration time by 90% with Python automation on top of SAP FICO (EssilorLuxottica)
+- Improved customs-workflow efficiency, cutting customs-document registration time by 90% with Python automation on top of SAP FICO (EssilorLuxottica)
 - Built algorithmic matching and clearing tools for AP transactions, materially accelerating month-end close (EssilorLuxottica)
-- Delivered financial reporting and integration insight for the Group's latest acquisitions in Spain and Portugal (EssilorLuxottica)
+- Delivered financial reporting and integration insight for the Group's acquisitions in Spain and Portugal (EssilorLuxottica)
 - Built seller KPI and revenue dashboards and automated third-party seller onboarding workflows (Falabella)
 - Ran credential issuance and database integrity for 40,000+ accredited staff at Lollapalooza Chile 2022 (LOTUS Producciones, internship)
 
 ## Experience
 
-- 2025 – present · GBS EMEA AP Subsidiaries Specialist · EssilorLuxottica · Agordo, Italy — end-to-end P2P for the Italian operations; SAP FICO GL and cost-centre automation; Python customs (DUA) automation; AP reconciliation and month-end close; M&A reporting for Spain and Portugal; vendor and logistics management
+- 2025 – present · GBS EMEA AP Subsidiaries Specialist · EssilorLuxottica · Agordo, Italy — end-to-end P2P for the Italian operations; previously finance transformation projects: SAP finance (FICO) and procurement (MM) module transition, SAP–Python–reporting integration, GL and cost-centre automation, customs-workflow automation, AP reconciliation and month-end close, M&A reporting for Spain and Portugal; vendor and logistics management
 - 2023 – 2024 · International Marketplace Analyst · Falabella · Santiago, Chile — seller KPI and revenue dashboards; CRM automation of seller onboarding and lifecycle; quantitative demand forecasting; US and Chinese retail partners entering the Chilean market
 - 2022 · Database Analyst (Internship) · LOTUS Producciones (Lollapalooza Chile) · Chile — credentialing database for 40,000+ accredited staff; access logistics for 20+ international agents; supplier integration into the Puntoticket platform; role-based access permissions
 - 2020 – 2021 · R&D Product Manager · Neo Bags Design · Chile — sustainable-product R&D from concept through MVP and validation, co-funded by CORFO and Teck; circular-economy principles

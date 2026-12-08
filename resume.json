@@ -2,11 +2,11 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Fabio Solari",
-    "label": "Finance Operations Specialist — Procure-to-Pay, SAP FICO & Process Automation",
+    "label": "Finance Operations Specialist — Procure-to-Pay, SAP FICO/MM & Finance Transformation",
     "email": "fabiosolaricalderon@outlook.com",
     "phone": "+39 351 421 1200",
     "url": "https://fabiosolari.com/",
-    "summary": "Finance operations professional specialising in Procure-to-Pay, SAP FICO and process automation. Owns the P2P cycle for EssilorLuxottica's Italian operations within GBS EMEA, building Python and SAP automations that shorten month-end close and remove manual work from finance teams.",
+    "summary": "Finance operations professional specialising in Procure-to-Pay, SAP FICO/MM and finance transformation. Within EssilorLuxottica's GBS EMEA, streamlined financial workflows, built synergy between SAP and finance systems, and handled the transition of the finance and procurement SAP modules. Now runs the P2P cycle for the Group's Italian operations.",
     "location": {
       "city": "Agordo",
       "region": "Veneto",
@@ -27,14 +27,15 @@
       "position": "GBS EMEA AP Subsidiaries Specialist",
       "url": "https://www.essilorluxottica.com/",
       "startDate": "2025",
-      "summary": "End-to-end Procure-to-Pay for the Italian operations within Global Business Services EMEA.",
+      "summary": "Finance transformation projects within Global Business Services EMEA; now end-to-end Procure-to-Pay for the Group's Italian operations.",
       "highlights": [
-        "Run the end-to-end P2P cycle for the Italian operations within GBS EMEA, ensuring financial compliance and control across corporate finance workflows.",
+        "Run the end-to-end P2P cycle for EssilorLuxottica's Italian operations within GBS EMEA, ensuring financial compliance and control and managing key vendor and logistics relationships.",
+        "Handled the transition of the finance (FICO) and procurement (MM) SAP modules, aligning finance and procurement workflows with the new set-up.",
+        "Streamlined financial workflows by connecting SAP with Python and reporting tools, reducing manual hand-offs between systems and teams.",
         "Automated General Ledger and cost-centre assignment for 30% of invoice volume in SAP FICO, improving accuracy and throughput.",
-        "Reduced DUA customs registration time by 90% by designing and deploying Python automation on top of SAP FICO.",
+        "Improved customs-workflow efficiency, cutting customs-document registration time by 90% with Python automation on top of SAP FICO.",
         "Built algorithmic matching and clearing tools for AP transactions, materially accelerating month-end close.",
-        "Deliver financial reporting and integration insight for the Group's latest acquisitions in Spain and Portugal.",
-        "Manage key vendor and logistics relationships to improve supply-chain workflows and working-capital efficiency."
+        "Delivered financial reporting and integration insight for the Group's acquisitions in Spain and Portugal."
       ]
     },
     {
@@ -131,6 +132,7 @@
         "Procure-to-Pay (P2P)",
         "Accounts Payable",
         "Month-end close & reconciliation",
+        "Finance transformation",
         "Vendor management"
       ]
     },
@@ -219,6 +221,6 @@
   "meta": {
     "canonical": "https://fabiosolari.com/resume.json",
     "version": "v1.0.0",
-    "lastModified": "2026-12-06T00:00:00Z"
+    "lastModified": "2026-12-08T00:00:00Z"
   }
 }
